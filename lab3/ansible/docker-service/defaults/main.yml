@@ -1,0 +1,5 @@
+docker_service__compose:
+  version: '3'
+  services:
+    app:
+      image: hello-world

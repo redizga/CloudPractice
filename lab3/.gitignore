@@ -1,0 +1,8 @@
+*.tfvars
+!*.tfvars.example
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+ansible/inventory.ini
+.DS_Store

@@ -1,0 +1,5 @@
+domain_name = "your_domain_name"
+tenant_id   = "your_project_id"
+user_name   = "your_username"
+password    = "your_password"
+region      = "ru-7"
